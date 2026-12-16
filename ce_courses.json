@@ -1,0 +1,904 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Introduction to Computer Engineering",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 2,
+      "name": "Programming Fundamentals",
+      "yearStudent": 1,
+      "difficulty": 3
+    },
+    {
+      "id": 3,
+      "name": "Discrete Mathematics",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 4,
+      "name": "Calculus I",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 5,
+      "name": "Linear Algebra",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 6,
+      "name": "Physics for Computer Engineers",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 7,
+      "name": "Digital Logic Fundamentals",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 8,
+      "name": "Computer Programming Laboratory",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 9,
+      "name": "Introduction to Algorithms",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 10,
+      "name": "Object-Oriented Programming",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 11,
+      "name": "Data Structures",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 12,
+      "name": "Engineering Mathematics",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 13,
+      "name": "Introduction to Electrical Circuits",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 14,
+      "name": "Boolean Algebra and Logic Gates",
+      "yearStudent": 1,
+      "difficulty": 3
+    },
+    {
+      "id": 15,
+      "name": "Calculus II",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 16,
+      "name": "Probability and Statistics",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 17,
+      "name": "Computer Organization Fundamentals",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 18,
+      "name": "Introduction to Assembly Language",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 19,
+      "name": "Technical Drawing for Engineers",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 20,
+      "name": "Engineering Physics II",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 21,
+      "name": "Computer Engineering Workshop",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 22,
+      "name": "Introduction to Databases",
+      "yearStudent": 1,
+      "difficulty": 3
+    },
+    {
+      "id": 23,
+      "name": "Digital Systems Laboratory",
+      "yearStudent": 1,
+      "difficulty": 3
+    },
+    {
+      "id": 24,
+      "name": "Fundamentals of Electronics",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 25,
+      "name": "Graph Theory",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 26,
+      "name": "Introduction to Operating Systems",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 27,
+      "name": "Programming in C and C++",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 28,
+      "name": "Computer Engineering Laboratory",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 29,
+      "name": "Engineering Probability",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 30,
+      "name": "Numerical Computing Fundamentals",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 31,
+      "name": "Introduction to Computer Networks",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 32,
+      "name": "Computer Architecture Basics",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 33,
+      "name": "Mathematical Foundations of Computing",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 34,
+      "name": "Introduction to Software Engineering",
+      "yearStudent": 1,
+      "difficulty": 3
+    },
+    {
+      "id": 35,
+      "name": "Logic Circuit Design",
+      "yearStudent": 1,
+      "difficulty": 4
+    },
+    {
+      "id": 36,
+      "name": "Introduction to Microprocessors",
+      "yearStudent": 1,
+      "difficulty": 5
+    },
+    {
+      "id": 37,
+      "name": "Computer Applications Laboratory",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 38,
+      "name": "Engineering Ethics and Professional Practice",
+      "yearStudent": 1,
+      "difficulty": 2
+    },
+    {
+      "id": 39,
+      "name": "Advanced Data Structures",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 40,
+      "name": "Algorithm Design and Analysis",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 41,
+      "name": "Computer Architecture",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 42,
+      "name": "Operating Systems",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 43,
+      "name": "Database Systems",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 44,
+      "name": "Computer Networks",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 45,
+      "name": "Microprocessor Systems",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 46,
+      "name": "Embedded Systems Fundamentals",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 47,
+      "name": "Digital System Design",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 48,
+      "name": "Theory of Computation",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 49,
+      "name": "Compiler Design",
+      "yearStudent": 2,
+      "difficulty": 8
+    },
+    {
+      "id": 50,
+      "name": "Programming Language Concepts",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 51,
+      "name": "Software Engineering",
+      "yearStudent": 2,
+      "difficulty": 5
+    },
+    {
+      "id": 52,
+      "name": "Computer Organization and Assembly",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 53,
+      "name": "Electronic Circuits",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 54,
+      "name": "Signals and Systems",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 55,
+      "name": "Digital Signal Processing Fundamentals",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 56,
+      "name": "Microcontroller Programming",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 57,
+      "name": "Computer Networks Laboratory",
+      "yearStudent": 2,
+      "difficulty": 5
+    },
+    {
+      "id": 58,
+      "name": "Database Design and Implementation",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 59,
+      "name": "Object-Oriented Software Design",
+      "yearStudent": 2,
+      "difficulty": 5
+    },
+    {
+      "id": 60,
+      "name": "Parallel Programming",
+      "yearStudent": 2,
+      "difficulty": 8
+    },
+    {
+      "id": 61,
+      "name": "Introduction to Artificial Intelligence",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 62,
+      "name": "Web Application Development",
+      "yearStudent": 2,
+      "difficulty": 5
+    },
+    {
+      "id": 63,
+      "name": "Computer Security Fundamentals",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 64,
+      "name": "Digital Logic Design Laboratory",
+      "yearStudent": 2,
+      "difficulty": 5
+    },
+    {
+      "id": 65,
+      "name": "Advanced Programming Techniques",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 66,
+      "name": "System Programming",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 67,
+      "name": "Computer Graphics Fundamentals",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 68,
+      "name": "Introduction to Information Theory",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 69,
+      "name": "Numerical Methods for Computing",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 70,
+      "name": "Software Testing and Quality Assurance",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 71,
+      "name": "Network Protocols and Communication",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 72,
+      "name": "VHDL and Hardware Description Languages",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 73,
+      "name": "Data Communication Systems",
+      "yearStudent": 2,
+      "difficulty": 6
+    },
+    {
+      "id": 74,
+      "name": "Advanced Database Management",
+      "yearStudent": 2,
+      "difficulty": 7
+    },
+    {
+      "id": 75,
+      "name": "Artificial Intelligence",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 76,
+      "name": "Machine Learning",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 77,
+      "name": "Deep Learning",
+      "yearStudent": 3,
+      "difficulty": 9
+    },
+    {
+      "id": 78,
+      "name": "Computer Vision",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 79,
+      "name": "Natural Language Processing",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 80,
+      "name": "Neural Networks",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 81,
+      "name": "Data Mining",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 82,
+      "name": "Distributed Systems",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 83,
+      "name": "Cloud Computing",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 84,
+      "name": "Advanced Operating Systems",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 85,
+      "name": "Software Architecture and Design",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 86,
+      "name": "Design Patterns in Software Engineering",
+      "yearStudent": 3,
+      "difficulty": 6
+    },
+    {
+      "id": 87,
+      "name": "Advanced Computer Networks",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 88,
+      "name": "Network Security",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 89,
+      "name": "Cryptography and Network Security",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 90,
+      "name": "Embedded Systems Design",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 91,
+      "name": "Real-Time Operating Systems",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 92,
+      "name": "Internet of Things",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 93,
+      "name": "FPGA Design and Implementation",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 94,
+      "name": "Advanced Computer Architecture",
+      "yearStudent": 3,
+      "difficulty": 9
+    },
+    {
+      "id": 95,
+      "name": "Parallel and Distributed Computing",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 96,
+      "name": "Information Retrieval Systems",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 97,
+      "name": "Data Science and Analytics",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 98,
+      "name": "Big Data Processing",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 99,
+      "name": "Software Requirements Engineering",
+      "yearStudent": 3,
+      "difficulty": 6
+    },
+    {
+      "id": 100,
+      "name": "Advanced Software Testing",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 101,
+      "name": "Mobile Application Engineering",
+      "yearStudent": 3,
+      "difficulty": 6
+    },
+    {
+      "id": 102,
+      "name": "Backend Systems Development",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 103,
+      "name": "Frontend Systems Development",
+      "yearStudent": 3,
+      "difficulty": 6
+    },
+    {
+      "id": 104,
+      "name": "Database Systems Optimization",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 105,
+      "name": "NoSQL and Distributed Databases",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 106,
+      "name": "Software Project Management",
+      "yearStudent": 3,
+      "difficulty": 5
+    },
+    {
+      "id": 107,
+      "name": "Computer Graphics and Visualization",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 108,
+      "name": "Digital Image Processing",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 109,
+      "name": "Robotics and Autonomous Systems",
+      "yearStudent": 3,
+      "difficulty": 9
+    },
+    {
+      "id": 110,
+      "name": "Control Systems for Computer Engineers",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 111,
+      "name": "Hardware-Software Co-Design",
+      "yearStudent": 3,
+      "difficulty": 9
+    },
+    {
+      "id": 112,
+      "name": "Secure Software Development",
+      "yearStudent": 3,
+      "difficulty": 7
+    },
+    {
+      "id": 113,
+      "name": "Compiler Construction",
+      "yearStudent": 3,
+      "difficulty": 9
+    },
+    {
+      "id": 114,
+      "name": "Software-Defined Networking",
+      "yearStudent": 3,
+      "difficulty": 8
+    },
+    {
+      "id": 115,
+      "name": "Advanced Machine Learning",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 116,
+      "name": "Reinforcement Learning",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 117,
+      "name": "Advanced Deep Learning",
+      "yearStudent": 4,
+      "difficulty": 10
+    },
+    {
+      "id": 118,
+      "name": "Advanced Computer Vision",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 119,
+      "name": "Advanced Natural Language Processing",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 120,
+      "name": "Generative Artificial Intelligence",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 121,
+      "name": "Advanced Robotics",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 122,
+      "name": "Autonomous Embedded Systems",
+      "yearStudent": 4,
+      "difficulty": 10
+    },
+    {
+      "id": 123,
+      "name": "Advanced Distributed Systems",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 124,
+      "name": "High Performance Computing",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 125,
+      "name": "Parallel Algorithms",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 126,
+      "name": "Advanced Network Protocol Design",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 127,
+      "name": "Wireless Communication Systems",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 128,
+      "name": "Advanced Cybersecurity",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 129,
+      "name": "Penetration Testing and Vulnerability Analysis",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 130,
+      "name": "Advanced Cryptographic Systems",
+      "yearStudent": 4,
+      "difficulty": 10
+    },
+    {
+      "id": 131,
+      "name": "VLSI Design",
+      "yearStudent": 4,
+      "difficulty": 10
+    },
+    {
+      "id": 132,
+      "name": "Digital Integrated Circuit Design",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 133,
+      "name": "Advanced FPGA Architecture",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 134,
+      "name": "Hardware Verification and Testing",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 135,
+      "name": "Computer System Performance Evaluation",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 136,
+      "name": "Kernel Development and System Programming",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 137,
+      "name": "Advanced Database Systems",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 138,
+      "name": "Distributed Database Architecture",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 139,
+      "name": "Cloud Infrastructure Engineering",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 140,
+      "name": "DevOps and Software Deployment",
+      "yearStudent": 4,
+      "difficulty": 7
+    },
+    {
+      "id": 141,
+      "name": "Formal Methods in Computer Engineering",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 142,
+      "name": "Quantum Computing Fundamentals",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 143,
+      "name": "Information Theory and Coding",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 144,
+      "name": "Advanced Algorithm Analysis",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 145,
+      "name": "Computational Complexity Theory",
+      "yearStudent": 4,
+      "difficulty": 10
+    },
+    {
+      "id": 146,
+      "name": "Computer Engineering Research Methods",
+      "yearStudent": 4,
+      "difficulty": 6
+    },
+    {
+      "id": 147,
+      "name": "Final Year Engineering Project",
+      "yearStudent": 4,
+      "difficulty": 9
+    },
+    {
+      "id": 148,
+      "name": "Advanced Software Architecture",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 149,
+      "name": "Geographic Information Systems Engineering",
+      "yearStudent": 4,
+      "difficulty": 8
+    },
+    {
+      "id": 150,
+      "name": "Computer Engineering Seminar",
+      "yearStudent": 4,
+      "difficulty": 6
+    }
+  ]
+}
